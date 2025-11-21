@@ -1,0 +1,183 @@
+header{
+ text-align: center;
+ background-color: black;
+ color: purple;
+ padding: 22px;
+ font-size: 20px;
+}
+.logo{
+ font-size: 30px;
+ float: left;
+
+}
+nav ul{
+ padding: 0;
+ margin: 0;
+}
+
+
+.hamburger{
+ display: none;
+}
+ul li{
+ display: inline;
+ padding: 10px;
+ list-style-type: none;
+}
+li a{
+ text-decoration: none;
+ color: white;
+}
+li a:hover{
+ color: #ff00ff;
+}
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 80px 20px 40px;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/contact-hero.jpg') center/cover no-repeat;
+    color: #fff;
+    animation: fadeIn 1.5s ease-in;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    color: #ff00ff;
+    text-shadow: 0 0 10px #ff00ff;
+}
+
+.hero-text p {
+    font-size: 1.2rem;
+}
+
+/* Contact Section */
+.contact-section {
+    padding: 50px 20px;
+}
+
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    width: 90%;
+    margin: 0 auto;
+    justify-content: center;
+}
+
+.contact-form, .contact-info {
+    flex: 1;
+    min-width: 300px;
+    background-color: rgba(0,0,0,0.6);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.contact-form h2, .contact-info h2 {
+    color: #ff00ff;
+    margin-bottom: 15px;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+
+.contact-form button {
+    background-color: #00ffcc;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.contact-form button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00ffcc, 0 0 25px #00ffcc;
+}
+
+.contact-info p {
+    color: #fff;
+    margin: 10px 0;
+}
+.contact-info a {
+    color: #00ffcc;
+    text-decoration: none;
+    font-weight: bold;
+    transition: text-shadow 0.3s;
+}
+
+.contact-info a:hover {
+    text-shadow: 0 0 5px #00ffcc, 0 0 10px #00ffcc;
+}
+
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Responsive Navigation */
+@media (max-width: 768px) {
+    .nav-links {
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background-color: #111;
+        width: 200px;
+        display: none;
+        padding: 10px 0;
+        border-radius: 5px;
+        z-index: 999;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .nav-links li {
+        display: block;
+        margin: 10px 0;
+        text-align: right;
+        padding-right: 15px;
+    }
+
+    .hamburger {
+        display: block;
+        font-size: 2rem;
+        color: #00ffcc;
+        cursor: pointer;
+        position: absolute;
+        right: 20px;
+        top: 15px;
+        z-index: 1000;
+    }
+
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+
+    .hero-text p {
+        font-size: 1rem;
+    }
+
+    .contact-container {
+        flex-direction: column;
+    }
+}
+
+/* Footer */
+footer {
+    background-color: #111;
+    text-align: center;
+    padding: 25px 0;
+    color: #fff;
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Neon Clothes Shop</title>
+    <link rel="stylesheet" href="style.css"> <!-- shared homepage CSS -->
+    <link rel="stylesheet" href="about.css"> <!-- page-specific CSS -->
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header>
+        <nav>
+            <div class="logo">Neon Clothes Shop</div>
+            <div class="hamburger">&#9776;</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>About Us</h1>
+            <p>Learn more about Neon Clothes Shop and our passion for fashion.</p>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <main>
+        <section class="about-content">
+            <div class="text">
+                <div class="text-box">
+                    <h2>Our Mission</h2>
+                    <p>We aim to provide stylish, high-quality clothes and shoes that let our clients express themselves confidently. Fashion should be fun, bold, and accessible to everyone.</p>
+
+                    <h2>Our Story</h2>
+                    <p>Founded in 2025, Neon Clothes Shop began as a small boutique and grew into an online destination loved by fashion enthusiasts. Our passion for design and customer satisfaction drives everything we do.</p>
+                </div>
+            </div>
+
+            <div class="image">
+                <img src="clothes/airforce.jpg" alt="Fashionable clothes and shoes">
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2025 Neon Clothes Shop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Hamburger JS -->
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('show');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Neon Clothes Shop</title>
+    <link rel="stylesheet" href="style.css"> <!-- shared homepage styles -->
+    <link rel="stylesheet" href="shop.css">  <!-- shop page styles -->
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header>
+        <nav>
+            <div class="logo">Neon Clothes Shop</div>
+            <div class="hamburger">&#9776;</div> <!-- for mobile menu -->
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="shop-hero">
+        <div class="hero-text">
+            <h1>Our Products</h1>
+            <p>Discover the latest clothes and shoes designed to make you stand out.</p>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <main>
+        <section class="product-grid">
+            <!-- Example Product Card -->
+            <div class="product-card">
+                <img src="clothes/jack.jpg" alt="Product 1">
+                <h2>Neon Jacket</h2>
+                <p>KSh 500</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="clothes/airforce.jpg" alt="Product 2">
+                <h2>Stylish Sneakers</h2>
+                <p>KSh 3,200</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="clothes/da1.jpg" alt="Product 2">
+                <h2>Stylish Sneakers</h2>
+                <p>KSh 2500</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="clothes/mens jacket.jpg" alt="Product 2">
+                <h2>men's jacket</h2>
+                <p>KSh 500</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="clothes/jeans.jpg" alt="Product 3">
+                <h2>Denim Jeans</h2>
+                <p>KSh 1000</p>
+                <button>Add to Cart</button>
+            </div>
+
+             <div class="product-card">
+                <img src="clothes/jins.jpg" alt="Product 3">
+                <h2>Denim Jeans</h2>
+                <p>KSh 1000</p>
+                <button>Add to Cart</button>
+            </div>
+
+             <div class="product-card">
+                <img src="clothes/trndy1.jpg" alt="Product 3">
+                <h2>Trendy Jackets</h2>
+                <p>KSh 1000</p>
+                <button>Add to Cart</button>
+            </div>
+
+             <div class="product-card">
+                <img src="clothes/trendy2.jpg" alt="Product 3">
+                <h2>Trendy jacket</h2>
+                <p>KSh 1000</p>
+                <button>Add to Cart</button>
+            </div>
+
+             <div class="product-card">
+                <img src="clothes/denim cargo jeans.jpg" alt="Product 3">
+                <h2>Denim Cargo</h2>
+                <p>KSh 1000</p>
+                <button>Add to Cart</button>
+            </div>
+
+             <div class="product-card">
+                <img src="clothes/croptop1.jpg" alt="Product 3">
+                <h2>crop top</h2>
+                <p>KSh 400</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="clothes/world.jpg" alt="Product 3">
+                <h2>Chelsea Jersey</h2>
+                <p>KSh 1000</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="clothes/ds.jpg" alt="Product 3">
+                <h2>New Nike</h2>
+                <p>KSh 2500</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <!-- Add more products as needed -->
+        </section>
+
+        <!-- Featured Products / Shop Section -->
+<section class="featured-products">
+    <h2>Featured Products</h2>
+    <div class="product-grid">
+        <div class="product-card" data-name="teenboy casual" data-price="1500">
+            <img src="clothes/teenboy.jpg" alt="Neon Jacket">
+            <h3>Teen boy</h3>
+            <p>KSh 1500</p>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product-card" data-name="Croptop jersey" data-price="1000">
+            <img src="clothes/etihad.jpg" alt="Stylish Sneakers">
+            <h3>Jersey Croptop</h3>
+            <p>KSh 1000</p>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product-card" data-name="Manchester Jersey" data-price="1000">
+            <img src="clothes/team viewer.jpg" alt="Denim Jeans">
+            <h3>Manchester Jersey</h3>
+            <p>KSh 1000</p>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Cart Section -->
+    <div class="cart">
+        <h2>Your Cart</h2>
+        <ul class="cart-items"></ul>
+        <p class="cart-total">Total: KSh 0</p>
+        <button class="clear-cart">Clear Cart</button>
+    </div>
+</section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Neon Clothes Shop. All rights reserved.</p>
+    </footer>
+
+    <!-- JS for hamburger menu -->
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('show');
+        });
+        
+    const cart = [];
+    const cartItemsList = document.querySelector('.cart-items');
+    const cartTotal = document.querySelector('.cart-total');
+
+    // Add to Cart buttons
+    document.querySelectorAll('.add-to-cart').forEach(button => {
+        button.addEventListener('click', () => {
+            const productCard = button.parentElement;
+            const name = productCard.getAttribute('data-name');
+            const price = parseInt(productCard.getAttribute('data-price'));
+            
+            // Add item to cart
+            cart.push({name, price});
+            updateCart();
+        });
+    });
+
+    // Clear cart button
+    document.querySelector('.clear-cart').addEventListener('click', () => {
+        cart.length = 0;
+        updateCart();
+    });
+
+    // Update cart display
+    function updateCart() {
+        cartItemsList.innerHTML = '';
+        let total = 0;
+
+        cart.forEach((item, index) => {
+            total += item.price;
+
+            const li = document.createElement('li');
+            li.textContent = `${item.name} - KSh ${item.price}`;
+            
+            // Remove item button
+            const removeBtn = document.createElement('button');
+            removeBtn.textContent = 'Remove';
+            removeBtn.style.marginLeft = '10px';
+            removeBtn.addEventListener('click', () => {
+                cart.splice(index, 1);
+                updateCart();
+            });
+
+            li.appendChild(removeBtn);
+            cartItemsList.appendChild(li);
+        });
+
+        cartTotal.textContent = `Total: KSh ${total}`;
+    }
+
+
+    </script>
+</body>
+</html>
